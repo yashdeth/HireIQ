@@ -1,0 +1,13 @@
+first backend
+1)mvn clean package -DskipTests
+2)java -jar target\hireiq-backend-1.0.0.jar --spring.profiles.active=local
+
+if failed to start 
+1)netstat -ano | findstr :8080
+o/p=>TCP    0.0.0.0:8080    0.0.0.0:0    LISTENING    12345
+2)taskkill /PID 12345 /F
+
+
+then frontend
+1)(clean up command)
+2)npm run dev
